@@ -1,0 +1,22 @@
+{
+  "name": "context-optimizer",
+  "version": "0.1.0",
+  "description": "CLI proxy that compresses tool responses and deduplicates context for AI coding agents",
+  "main": "dist/cli.js",
+  "type": "module",
+  "bin": {
+    "context-optimizer": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
